@@ -5,6 +5,6 @@
 # Replace the hostname below with your actual Render service URL after deployment.
 [[redirects]]
   from = "/api/*"
-  to = "https://REPLACE-WITH-YOUR-RENDER-SERVICE.onrender.com/api/:splat"
+  to = "https://star-fate-pro-max.onrender.com/api/:splat"
   status = 200
   force = true
