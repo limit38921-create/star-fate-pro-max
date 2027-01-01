@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: xingming-pro-max-api
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm run server
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: OPENAI_MODEL
+        sync: false
+      - key: APP_ORIGIN
+        sync: false
+      - key: ZIWEI_ENGINE_ENABLED
+        value: "false"
